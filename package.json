@@ -23,10 +23,9 @@
     "commit": "cz",
     "prepublishOnly": "npm test && npm run build",
     "tsc": "tsc --noEmit",
-    "prepare": "husky install"
+    "prepare": "husky"
   },
   "lint-staged": {
-    "**/*.{css,less}": "stylelint --fix",
     "**/*.{js,mjs,jsx,ts,tsx}": "eslint",
     "**/*.{css,scss,less,js,mjs,jsx,ts,tsx,json,md}": "prettier -w"
   },

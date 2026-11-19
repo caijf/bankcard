@@ -1,6 +1,6 @@
 # bankcard
 
-[![npm](https://img.shields.io/npm/v/bankcard.svg)](https://npmjs.com/package/bankcard) ![GitHub](https://img.shields.io/github/license/caijf/bankcard.svg) [![Build Status](https://travis-ci.org/caijf/bankcard.svg?branch=master)](https://travis-ci.org/caijf/bankcard)
+[![npm](https://img.shields.io/npm/v/bankcard.svg)](https://npmjs.com/package/bankcard) ![GitHub](https://img.shields.io/github/license/caijf/bankcard.svg) [![CI](https://github.com/caijf/bankcard/actions/workflows/ci.yml/badge.svg)](https://github.com/caijf/bankcard/actions/workflows/ci.yml)
 
 通过银行卡号查询银行卡信息，支持浏览器端和 node 端
 
